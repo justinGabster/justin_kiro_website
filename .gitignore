@@ -17,6 +17,9 @@
 /.next/
 /out/
 
+# backups (contain private production data)
+/.backups/
+
 # production
 /build
 
@@ -30,8 +33,10 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# env files (commit only the documented template)
 .env*
+!.env.example
+.env.local
 
 # vercel
 .vercel
